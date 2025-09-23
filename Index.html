@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refaccionaria de Motos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: rgb(243, 219, 3);
+      color: #050505;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #555;
+    }
+
+    .slider {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+      position: relative;
+      overflow: hidden;
+      border-radius: 5px;
+    }
+    .slides {
+      display: flex;
+      width: 400%;
+      animation: slide 15s infinite;
+    }
+    .slides img {
+      width: 200%;
+    }
+    @keyframes slide {
+      0% { margin-left: 0; }
+      20% { margin-left: 0; }
+      25% { margin-left: -100%; }
+      45% { margin-left: -100%; }
+      50% { margin-left: -200%; }
+      70% { margin-left: -200%; }
+      75% { margin-left: -300%; }
+      95% { margin-left: -300%; }
+      100% { margin-left: -400%; }
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Refaccionaria de Motos</h1>
+    <p>Todo lo que tu moto necesita</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Slider/Carrusel -->
+  <div id="inicio" class="slider">
+    <div class="slides">
+      <img src="motos/OIP.webp" alt="Refacción 1">
+      <img src="motos/OIP (1).webp" alt="Refacción 2">
+      <img src="motos/OIP.jpeg" alt="Refacción 3">
+      <img src="motos/OIP (1).jpeg" alt="Refacción 4">
+    </div>
+  </div>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>Reparación, mantenimiento y venta de refacciones originales.</p>
+  </section>
+
+  <section id="productos">
+    <h2>Productos</h2>
+    <img src="motos/d92bee90-753b-4662-96d6-5cd495bf6e16.jpeg" alt="Refacción 1">
+    <p>Catálogo completo de piezas y accesorios para tu motocicleta.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Visítanos en nuestra tienda o llámanos al <strong>757-139-5902</strong>.</p>
+    <p>Email: contacto@refaccionariamotos.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Refaccionaria de Motos | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
