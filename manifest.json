@@ -1,0 +1,24 @@
+{
+"name": "Refaccionaria de Motos",
+"short_name": "RefaMotos",
+"description": "Venta de refacciones, accesorios y servicios para motocicletas.",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#cc0000",
+"orientation": "portrait",
+"start_url":"./index.html?utm_source=web_app_manifest",
+"scope":"./",
+"lang":"es-MX",
+"icons": [
+{
+"src":"./img/logo.png",
+"sizes":"1024x1024",
+"type":"image/png"
+},
+{
+"src":"./img/slider.png",
+"sizes":"512x512",
+"type":"image/png"
+}
+]
+}

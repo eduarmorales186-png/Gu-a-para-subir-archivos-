@@ -1,78 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8"/>
+    <link rel="stylesheet" href="style.css">
+    <title>miProyectoPWA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ---------------------1-Configuración de Meta etiquetas para que funcione nuestra PWA----------------- -->
+
+    <!-- Color de la app -->
+    <meta name="theme-color" content="#FB314E" />
+
+    <!-- Optimización para móvil -->
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+
+    <!-- Meta etiquetas PWA para Apple -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- Configuración general PWA -->
+    <link rel="manifest" href="manifest.json" />
+    <script scr="main.js"></script>
+    <script src="sw.js"></script>
   <title>Refaccionaria de Motos</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-    }
-    header {
-      background: rgb(243, 219, 3);
-      color: #050505;
-      padding: 15px;
-      text-align: center;
-    }
-    nav {
-      background: #333;
-      display: flex;
-      justify-content: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-    nav a {
-      color: white;
-      padding: 10px 20px;
-      text-decoration: none;
-    }
-    nav a:hover {
-      background: #555;
-    }
-
-    .slider {
-      width: 100%;
-      max-width: 600px;
-      margin: 20px auto;
-      position: relative;
-      overflow: hidden;
-      border-radius: 5px;
-    }
-    .slides {
-      display: flex;
-      width: 400%;
-      animation: slide 15s infinite;
-    }
-    .slides img {
-      width: 200%;
-    }
-    @keyframes slide {
-      0% { margin-left: 0; }
-      20% { margin-left: 0; }
-      25% { margin-left: -100%; }
-      45% { margin-left: -100%; }
-      50% { margin-left: -200%; }
-      70% { margin-left: -200%; }
-      75% { margin-left: -300%; }
-      95% { margin-left: -300%; }
-      100% { margin-left: -400%; }
-    }
-
-    section {
-      padding: 40px 20px;
-      text-align: center;
-    }
-    footer {
-      background: #333;
-      color: white;
-      text-align: center;
-      padding: 15px;
-    }
-  </style>
 </head>
 <body>
 
@@ -81,37 +30,55 @@
     <p>Todo lo que tu moto necesita</p>
   </header>
 
-  <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#servicios">Servicios</a>
-    <a href="#productos">Productos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+ <nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#productos">Productos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
 
   <!-- Slider/Carrusel -->
   <div id="inicio" class="slider">
     <div class="slides">
       <img src="motos/OIP.webp" alt="Refacción 1">
-      <img src="motos/OIP (1).webp" alt="Refacción 2">
-      <img src="motos/OIP.jpeg" alt="Refacción 3">
+      <img src="motos/OIP.jpeg" alt="Refacción 2">
+      <img src="motos/OIP (1).webp" alt="Refacción 3">
       <img src="motos/OIP (1).jpeg" alt="Refacción 4">
     </div>
   </div>
 
   <section id="servicios">
-    <h2>Servicios</h2>
-    <p>Reparación, mantenimiento y venta de refacciones originales.</p>
+    <h2>Servicios por 2</h2>
+    <p>Reparación, mantenimiento y venta de refacciones originales y demas cosas.</p>
   </section>
 
   <section id="productos">
     <h2>Productos</h2>
-    <img src="motos/d92bee90-753b-4662-96d6-5cd495bf6e16.jpeg" alt="Refacción 1">
-    <p>Catálogo completo de piezas y accesorios para tu motocicleta.</p>
+    <div class="productos-grid">
+      <div class="producto">
+        <img src="motos/descarga.webp" alt="Casco deportivo">
+        <h3>Casco Deportivo</h3>
+        <p>Casco de alta resistencia para máxima seguridad.</p>
+        <p class="precio">$1,200 MXN</p>
+      </div>
+      <div class="producto">
+        <img src="motos/OIP (2).jpeg" alt="Guantes de cuero">
+        <h3>Guantes de Cuero</h3>
+        <p>Guantes resistentes, cómodos y con protección extra.</p>
+        <p class="precio">$650 MXN</p>
+      </div>
+      <div class="producto">
+        <img src="motos/d92bee90-753b-4662-96d6-5cd495bf6e16.jpeg" alt="Chaleco protector">
+        <h3>Chaleco Protector</h3>
+        <p>Chaleco con protección integral para mayor seguridad.</p>
+        <p class="precio">$2,000 MXN</p>
+      </div>
+    </div>
   </section>
 
   <section id="contacto">
     <h2>Contacto</h2>
-    <p>Visítanos en nuestra tienda o llámanos al <strong>757-139-5902</strong>.</p>
+    <p>Visítanos en nuestra tienda o llámanos al <strong>757-139-59-02</strong>.</p>
     <p>Email: contacto@refaccionariamotos.com</p>
   </section>
 
@@ -120,4 +87,5 @@
   </footer>
 
 </body>
+
 </html>
